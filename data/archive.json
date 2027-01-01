@@ -1,8 +1,13 @@
 [
   {
+    "date_key": "2027-01-01",
+    "label": "January 01, 2027",
+    "file": "latest.json"
+  },
+  {
     "date_key": "2026-12-31",
     "label": "December 31, 2026",
-    "file": "latest.json"
+    "file": "2026-12-31.json"
   },
   {
     "date_key": "2026-12-30",
